@@ -21,3 +21,4 @@ Welcome to the AI/ML Intern assignment! This project is designed to test your co
 
 
 For more detailed instructions, please refer to the `ASSIGNMENT.md` file.
+Submitted TrigramModel assignment by Abhinav Khurana
